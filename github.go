@@ -43,6 +43,7 @@ type InstallationPermissions struct {
 	PullRequests                    *string `json:"pull_requests,omitempty"`
 	RepositoryAnnouncementBanners   *string `json:"repository_announcement_banners,omitempty"`
 	RepositoryHooks                 *string `json:"repository_hooks,omitempty"`
+	RepositoryCustomProperties      *string `json:"repository_custom_properties,omitempty"`
 	RepositoryProjects              *string `json:"repository_projects,omitempty"`
 	SecretScanningAlerts            *string `json:"secret_scanning_alerts,omitempty"`
 	Secrets                         *string `json:"secrets,omitempty"`
